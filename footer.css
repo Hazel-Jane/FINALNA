@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* --- FOOTER CONTAINER --- */
+footer {
+    position: relative;
+    width: 100%;
+    background: #bbe29a; 
+    padding: 50px 100px;
+
+}
+
+footer .container {
+    max-width: 1090px;
+    width: 100%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    grid-gap: 27px;
+    align-items: start;
+}
+
+
+/* --- HEADINGS --- */
+footer .container .sec h2 {
+    position: relative;
+    color: #080808; 
+    font-weight: 650;
+    margin-bottom: 20px;
+    font-size: 2rem; 
+}
+
+
+/* Styling for the Follow Us list container */
+.sec.followus h2 {
+    color: #309e33; 
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-size: 1.2rem; 
+}
+
+/* Styling for the list itself  */
+.sci-list {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.sci-list li {
+    margin-bottom: 12px; 
+}
+
+/* Styling for the links (icon and text) */
+.sci-list a {
+    text-decoration: none;
+    color: #1b1b1b;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s;
+}
+
+.sci-list a:hover {
+    color: rgb(136, 124, 21);
+}
+
+/* Styling for the icon */
+.sci-list a i {
+    color: #498b4c; 
+    font-size: 1.25rem;
+    margin-right: 10px; 
+}
+/* --- LINKS (Quick, Extra, Contact) --- */
+.quicklinks ul, .extralinks ul {
+    list-style: none; 
+}
+
+.quicklinks li, .extralinks li {
+    margin-bottom: 8px; 
+}
+
+.quicklinks li a, .extralinks li a {
+    text-decoration: none;
+    color: #1b1b1b;
+    font-size: 1.2rem;
+    display: inline-block;
+    transition: color 0.3s;
+}
+
+.quicklinks li a:hover, .extralinks li a:hover {
+    color: rgb(136, 124, 21);
+}
+
+/* --- CONTACT INFO --- */
+.contact ul {
+    list-style: none;
+}
+
+.info li {
+    display: grid;
+    grid-template-columns: 30px 1fr; 
+    margin-bottom: 15px;
+    align-items: start;
+}
+
+.info li span:nth-child(1) i {
+    color: #4CAF50; 
+    font-size: 1.2rem;
+}
+
+.info li span {
+    color: #1b1b1b;
+    font-size: 1.2rem;
+}
+
+.info a {
+    color: #1b1b1b;
+    text-decoration: none;
+    font-size: 1.2rem;
+    display: block; 
+    line-height: 1.5;
+}
+
+.info a:hover {
+    color: rgb(136, 124, 21);
+}
+
+/* --- COPYRIGHT TEXT --- */
+.copyrightText {
+    width: 100%;
+     background: rgb(50, 119, 47);
+    padding: 10px 100px;
+    text-align: center;
+}
+.copyrightText .copyright {
+    color: #ffffff;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* -------- TABLET (≤ 992px) -------- */
+@media (max-width: 992px) {
+    footer {
+        padding: 40px 40px;
+    }
+
+    footer .container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns instead of 4 */
+        gap: 30px;
+    }
+
+    .copyrightText {
+        padding: 10px 40px;
+    }
+}
+
+/* -------- MOBILE (≤ 600px) -------- */
+@media (max-width: 600px) {
+    footer {
+        padding: 30px 20px;
+    }
+
+    footer .container {
+        grid-template-columns: 1fr; /* Stack everything in 1 column */
+        text-align: left;
+    }
+
+    footer .container .sec h2 {
+        font-size: 1.4rem;
+    }
+
+    .sec.followus h2 {
+        font-size: 1.1rem;
+    }
+
+    .sci-list a,
+    .quicklinks li a, 
+    .extralinks li a,
+    .info span,
+    .info a {
+        font-size: 0.95rem;
+    }
+
+    .copyrightText {
+        padding: 10px 20px;
+    }
+
+    .copyrightText .copyright {
+        font-size: 0.9rem;
+    }
+}

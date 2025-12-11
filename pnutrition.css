@@ -1,0 +1,338 @@
+body {
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+ margin: 0;
+ padding: 0;
+ background-color: #F5FFFB; 
+ color: #333;
+}
+
+.nutrition-hero {
+ 
+ background: url(https://img.freepik.com/free-photo/buddha-bowl-dish-with-vegetables-legumes-top-view_1150-42589.jpg?semt=ais_hybrid&w=740&q=80) no-repeat center center/cover; 
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ justify-content: center;
+ text-align: center;
+ position: relative;
+ color: white;
+ min-height: 50vh;
+}
+
+.nutrition-hero::before {
+ content: '';
+ position: absolute;
+ top: 0;
+ left: 0;
+ right: 0;
+ bottom: 0;
+ background: rgba(31, 30, 30, 0.584); 
+}
+
+.hero-content {
+ position: relative;
+ z-index: 10;
+ padding: 2rem 5%;
+}
+
+.hero-content h1 {
+ font-size: 4rem; 
+ margin-bottom: 0.5rem;
+ letter-spacing: 2px;
+ font-weight: 700;
+ text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hero-content p {
+ font-size: 2rem;
+ font-style: italic;
+ color: #fef5a4; 
+ text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+}
+
+.weather-nutrition-tips {
+ padding: 4rem 5% 2rem;
+ text-align: center;
+ background-color: #F5FFFB;
+}
+
+.tips-container {
+ display: flex;
+ justify-content: center;
+ gap: 30px;
+ margin-top: 2rem;
+ flex-wrap: wrap; 
+}
+
+.tip-card {
+ flex: 1;
+ min-width: 300px;
+ max-width: 500px;
+ padding: 2rem;
+ border-radius: 15px;
+ box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+ text-align: left;
+   
+    position: relative;
+    overflow: hidden;
+    font-size: 1.5rem;
+}
+
+.tip-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0.05; 
+    background-repeat: no-repeat;
+    background-position: top 20px right 20px;
+    background-size: 100px;
+}
+
+.tip-card h3 {
+ font-size: 1.8rem;
+ margin-top: 0;
+ margin-bottom: 1.5rem;
+ padding-bottom: 10px;
+ border-bottom: 2px solid;
+    position: relative; 
+}
+
+/* --- SUNNY TIP DESIGN  --- */
+.sunny-tip {
+    background: linear-gradient(135deg, #fffde7, #fff9c4);
+    border: 1px solid #ffeb3b;
+    position: relative;
+    overflow: hidden;
+    margin-top: 3%;
+}
+
+.sunny-tip::after {
+    content: "";
+    position: absolute;
+    top: -30px;
+    left: -30px;
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle, rgba(255, 204, 0, 0.35), rgba(255, 204, 0, 0));
+    border-radius: 50%;
+    filter: blur(8px);
+}
+
+.sunny-tip::before {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/869/869869.png');
+    opacity: 0.13 !important;
+}
+
+/* --- RAINY TIP DESIGN --- */
+.rainy-tip {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    border: 1px solid #90caf9;
+    position: relative;
+    overflow: hidden;
+    margin-top: 3%;
+}
+
+.rainy-tip::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    width: 180px;
+    height: 180px;
+    background: radial-gradient(circle, rgba(25, 118, 210, 0.25), rgba(25, 118, 210, 0));
+    border-radius: 50%;
+    filter: blur(10px);
+}
+
+.rainy-tip::before {
+    background-image: url('https://cdn-icons-png.flaticon.com/512/414/414974.png');
+    opacity: 0.13 !important;
+}
+
+.tip-card ul {
+position: relative;
+ list-style-type: disc;
+ padding-left: 20px;
+ margin: 0;
+ line-height: 1.8;
+}
+
+.recipes-nutrition-section {
+ padding: 4rem 5%;
+text-align: center;
+}
+
+.section-title {
+ font-size: 2.5rem;
+ color: #467340;
+ margin-bottom: 0.5rem;
+ font-weight: 900;
+}
+
+.nutrition-cards-container {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+ gap: 2.5rem;
+
+}
+
+.recipe-card {
+ background: white;
+ border-radius: 15px;
+ box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+ padding: 1.5rem;
+ text-align: left;
+ transition: all 0.3s;
+ border: 1px solid #e0e0e0;
+ position: relative; 
+}
+
+/* Delete Icon  */
+.delete-icon {
+ position: absolute;
+ top: 15px;
+ right: 15px;
+color: #f44336; 
+ font-size: 1.5rem;
+ cursor: pointer;
+ transition: color 0.2s, transform 0.2s;
+ z-index: 10;
+}
+
+.delete-icon:hover {
+ color: #d32f2f;
+ transform: scale(1.1);
+}
+
+.recipe-card:hover {
+ box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+transform: translateY(-5px);
+}
+
+.recipe-card h3 {
+ color: #333;
+ font-size: 1.6rem;
+ margin-top: 0;
+ margin-bottom: 1rem;
+ border-bottom: 3px solid #ffcc00;
+ display: inline-block;
+ padding-bottom: 5px;
+}
+
+.macro-info {
+ display: flex; flex-direction: column;
+ grid-template-columns: 1fr 1fr 1fr;
+ gap: 12px;
+ margin-top: 1rem;
+ font-size: 1rem;
+}
+
+.macro-info div {
+ padding: 5px;
+ border-radius: 8px;
+ font-weight: bold;
+ text-align: center;
+}
+
+/* Macro Colors  */
+.macro-calories { background-color: #fff3e0; color: #ff9800; border: 1px solid #ffb74d; } 
+.macro-carbs { background-color: #e0f7fa; color: #00bcd4; border: 1px solid #4dd0e1; } 
+.macro-protein { background-color: #e8f5e9; color: #43a047; border: 1px solid #81c784; } 
+.macro-fat { background-color: #fbe9e7; color: #ff5722; border: 1px solid #ff8a65; } 
+
+/* HEIGHT FIX for Recipe Cards */
+.chart-container {
+ width: 100%;
+ max-width: 280px; 
+ margin: 1.5rem auto 0;
+    max-height: 250px; 
+    overflow: hidden;
+}
+
+/* RESPONSIVE DESIGN  */
+
+/* --- TABLET SCREEN (768px and below) --- */
+@media screen and (max-width: 768px) {
+    
+    /* Hero Section Adjustments */
+    .nutrition-hero {
+        min-height: 40vh; /* Slightly shorter banner */
+    }
+
+    .hero-content h1 {
+        font-size: 3rem; /* Smaller Title */
+    }
+
+    .hero-content p {
+        font-size: 1.5rem; /* Smaller Subtitle */
+    }
+
+    /* Weather Tips Layout */
+    .tips-container {
+        gap: 20px;
+    }
+
+    .tip-card {
+        min-width: 100%; 
+        max-width: 100%;
+    }
+
+    /* Recipe Grid Adjustments */
+    .nutrition-cards-container {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+/* --- MOBILE SCREEN (480px and below) --- */
+@media screen and (max-width: 480px) {
+
+    /* Hero Section */
+    .nutrition-hero {
+        min-height: 35vh;
+        background-attachment: scroll; 
+    }
+    .hero-content {
+        padding: 1.5rem;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem; 
+        letter-spacing: 1px;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem; 
+    }
+    /* General Padding */
+    .weather-nutrition-tips,
+    .recipes-nutrition-section {
+        padding: 2rem 1.5rem; 
+    }
+
+    /* Tips Cards */
+    .tip-card {
+        padding: 1.5rem;
+        font-size: 1rem; 
+    }
+    .tip-card h3 {
+        font-size: 1.4rem;
+    }
+   
+    .nutrition-cards-container {
+        grid-template-columns: 1fr; 
+        gap: 1.5rem;
+    }
+
+    .recipe-card {
+        padding: 1.2rem;
+    }
+
+    .chart-container {
+        max-width: 100%;
+        max-height: 220px;
+    }
+}
